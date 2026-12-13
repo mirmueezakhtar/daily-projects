@@ -504,7 +504,7 @@
     "name": "dupe-finder",
     "description": "Finds duplicate files safely, with hardlink and image modes",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/dupe-finder",
     "demo": ""

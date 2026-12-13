@@ -75,7 +75,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [api-mock-server](https://github.com/mirmueezakhtar/api-mock-server) | Serves a mock API from an OpenAPI 3 spec | Python | Coming soon | - |
 | [uptime-monitor-lite](https://github.com/mirmueezakhtar/uptime-monitor-lite) | Self-hosted uptime monitor with a static status page | Python | Coming soon | - |
 | [doc2md](https://github.com/mirmueezakhtar/doc2md) | Converts PDF, DOCX, HTML and PPTX into clean Markdown | Python | Coming soon | - |
-| [dupe-finder](https://github.com/mirmueezakhtar/dupe-finder) | Finds duplicate files safely, with hardlink and image modes | Python | Coming soon | - |
+| [dupe-finder](https://github.com/mirmueezakhtar/dupe-finder) | Finds duplicate files safely, with hardlink and image modes | Python | Ready | - |
 | [notes-to-flashcards](https://github.com/mirmueezakhtar/notes-to-flashcards) | Turns markdown notes into Anki and Quizlet cards | Python | Ready | - |
 | [timetable-solver](https://github.com/mirmueezakhtar/timetable-solver) | Builds clash-free university timetables with constraints | Python | Ready | [open](https://mirmueezakhtar.github.io/timetable-solver/) |
 
