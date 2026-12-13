@@ -524,9 +524,9 @@
     "name": "timetable-solver",
     "description": "Builds clash-free university timetables with constraints",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/timetable-solver",
-    "demo": ""
+    "demo": "https://mirmueezakhtar.github.io/timetable-solver/"
   }
 ]

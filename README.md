@@ -77,7 +77,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [doc2md](https://github.com/mirmueezakhtar/doc2md) | Converts PDF, DOCX, HTML and PPTX into clean Markdown | Python | Coming soon | - |
 | [dupe-finder](https://github.com/mirmueezakhtar/dupe-finder) | Finds duplicate files safely, with hardlink and image modes | Python | Coming soon | - |
 | [notes-to-flashcards](https://github.com/mirmueezakhtar/notes-to-flashcards) | Turns markdown notes into Anki and Quizlet cards | Python | Coming soon | - |
-| [timetable-solver](https://github.com/mirmueezakhtar/timetable-solver) | Builds clash-free university timetables with constraints | Python | Coming soon | - |
+| [timetable-solver](https://github.com/mirmueezakhtar/timetable-solver) | Builds clash-free university timetables with constraints | Python | Ready | [open](https://mirmueezakhtar.github.io/timetable-solver/) |
 
 ## Status
 
