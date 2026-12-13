@@ -514,7 +514,7 @@
     "name": "notes-to-flashcards",
     "description": "Turns markdown notes into Anki and Quizlet cards",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/notes-to-flashcards",
     "demo": ""
