@@ -364,10 +364,10 @@
     "name": "study-pomodoro",
     "description": "Pomodoro timer with per-subject stats",
     "tech": "JavaScript, PWA",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/study-pomodoro",
-    "demo": ""
+    "demo": "https://mirmueezakhtar.github.io/study-pomodoro/"
   },
   {
     "category": "Web apps for everyday use",

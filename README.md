@@ -56,7 +56,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [study-planner](https://github.com/mirmueezakhtar/study-planner) | Spaced-repetition revision timetable around exam dates | JavaScript | Coming soon | - |
 | [habit-tracker-pwa](https://github.com/mirmueezakhtar/habit-tracker-pwa) | Offline habit tracker with streaks and heatmap | JavaScript, PWA | Coming soon | - |
 | [POS-SYSTEM](https://github.com/mirmueezakhtar/POS-SYSTEM) | Offline point-of-sale for small shops with receipts and inventory | JavaScript, PWA | Coming soon | - |
-| [study-pomodoro](https://github.com/mirmueezakhtar/study-pomodoro) | Pomodoro timer with per-subject stats | JavaScript, PWA | Coming soon | - |
+| [study-pomodoro](https://github.com/mirmueezakhtar/study-pomodoro) | Pomodoro timer with per-subject stats | JavaScript, PWA | Ready | [open](https://mirmueezakhtar.github.io/study-pomodoro/) |
 | [bill-splitter](https://github.com/mirmueezakhtar/bill-splitter) | Splits one restaurant bill item by item | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/bill-splitter/) |
 | [cgpa-planner](https://github.com/mirmueezakhtar/cgpa-planner) | GPA/CGPA calculator with HEC scale and target planning | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/cgpa-planner/) |
 | [pk-sms-scam-detector](https://github.com/mirmueezakhtar/pk-sms-scam-detector) | Paste an SMS, get a scam score and advice in English and Urdu | JavaScript, Python | Ready | [open](https://mirmueezakhtar.github.io/pk-sms-scam-detector/) |
