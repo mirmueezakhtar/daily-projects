@@ -25,7 +25,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [sigma-rule-tester](https://github.com/mirmueezakhtar/sigma-rule-tester) | Runs Sigma rules against JSON logs locally, with CI test folders | Python | Coming soon | - |
 | [port-scan-lite](https://github.com/mirmueezakhtar/port-scan-lite) | Async TCP port and service scanner for networks you own | Python | Coming soon | - |
 | [leak-guard](https://github.com/mirmueezakhtar/leak-guard) | Fast single-binary secret scanner for folders and git history | Go | Coming soon | - |
-| [phishing-url-checker](https://github.com/mirmueezakhtar/phishing-url-checker) | Browser extension that warns about lookalike and phishing domains | JavaScript | Coming soon | - |
+| [phishing-url-checker](https://github.com/mirmueezakhtar/phishing-url-checker) | Browser extension that warns about lookalike and phishing domains | JavaScript | Ready | - |
 | [fim-lite](https://github.com/mirmueezakhtar/fim-lite) | File integrity monitor with signed baselines and Wazuh/ELK output | Python | Ready | - |
 | [sshd-config-auditor](https://github.com/mirmueezakhtar/sshd-config-auditor) | CIS-style checks for sshd_config with fix lines | Python | Ready | - |
 

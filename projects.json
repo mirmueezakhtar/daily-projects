@@ -154,7 +154,7 @@
     "name": "phishing-url-checker",
     "description": "Browser extension that warns about lookalike and phishing domains",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/phishing-url-checker",
     "demo": ""
