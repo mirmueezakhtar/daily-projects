@@ -374,10 +374,10 @@
     "name": "bill-splitter",
     "description": "Splits one restaurant bill item by item",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/bill-splitter",
-    "demo": ""
+    "demo": "https://mirmueezakhtar.github.io/bill-splitter/"
   },
   {
     "category": "Web apps for everyday use",
