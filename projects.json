@@ -164,7 +164,7 @@
     "name": "fim-lite",
     "description": "File integrity monitor with signed baselines and Wazuh/ELK output",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/fim-lite",
     "demo": ""
