@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mir Mueez Akhtar - projects</title>
+<style>
+  :root { --bg: #fafafa; --fg: #1d1d1f; --muted: #666; --card: #fff; --line: #e3e3e3; --accent: #1f6feb; --ok: #1a7f37; --wip: #9a6700; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111; --fg: #e8e8e8; --muted: #9a9a9a; --card: #1a1a1a; --line: #2c2c2c; --accent: #58a6ff; --ok: #3fb950; --wip: #d29922; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .intro { color: var(--muted); margin: 0 0 24px; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  input, select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--fg); }
+  input { flex: 1 1 240px; }
+  .count { color: var(--muted); font-size: 13px; margin: 8px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+  .card a.name { color: var(--accent); font-weight: 600; text-decoration: none; word-break: break-word; }
+  .card a.name:hover { text-decoration: underline; }
+  .desc { margin: 0; }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--muted); margin-top: auto; }
+  .status { font-weight: 600; }
+  .status.Ready { color: var(--ok); }
+  .status.In-progress { color: var(--wip); }
+  .empty { color: var(--muted); padding: 24px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Projects</h1>
+  <p class="intro">Small projects I build to practice security, ML/NLP, web dev and tooling. Source for each is on <a href="https://github.com/mirmueezakhtar">GitHub</a>.</p>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search by name, description or tech" aria-label="Search">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="st" aria-label="Status">
+      <option value="">Any status</option>
+      <option>Ready</option>
+      <option>In progress</option>
+      <option>Coming soon</option>
+    </select>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+  const $ = (id) => document.getElementById(id);
+  let projects = [];
+
+  function el(tag, attrs, text) {
+    const e = document.createElement(tag);
+    Object.assign(e, attrs || {});
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  function render() {
+    const q = $("q").value.trim().toLowerCase();
+    const cat = $("cat").value;
+    const st = $("st").value;
+    const shown = projects.filter((p) =>
+      (!cat || p.category === cat) &&
+      (!st || p.status === st) &&
+      (!q || [p.name, p.description, p.tech].join(" ").toLowerCase().includes(q)));
+    const grid = $("grid");
+    grid.replaceChildren();
+    for (const p of shown) {
+      const card = el("div", { className: "card" });
+      card.append(el("a", { className: "name", href: p.repo }, p.name));
+      card.append(el("p", { className: "desc" }, p.description));
+      const meta = el("div", { className: "meta" });
+      meta.append(el("span", { className: "status " + p.status.replace(" ", "-") }, p.status));
+      meta.append(el("span", {}, p.category));
+      meta.append(el("span", {}, p.tech));
+      if (p.demo) meta.append(el("a", { href: p.demo }, "Live demo"));
+      card.append(meta);
+      grid.append(card);
+    }
+    if (!shown.length) grid.append(el("p", { className: "empty" }, "No projects match."));
+    const ready = projects.filter((p) => p.status === "Ready").length;
+    $("count").textContent = `Showing ${shown.length} of ${projects.length} projects (${ready} ready)`;
+  }
+
+  fetch("projects.json")
+    .then((r) => r.json())
+    .then((data) => {
+      projects = data;
+      for (const c of [...new Set(data.map((p) => p.category))]) $("cat").append(el("option", {}, c));
+      for (const id of ["q", "cat", "st"]) $(id).addEventListener("input", render);
+      render();
+    })
+    .catch(() => { $("grid").append(el("p", { className: "empty" }, "Could not load projects.json.")); });
+</script>
+</body>
+</html>

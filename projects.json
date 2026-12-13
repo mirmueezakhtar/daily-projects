@@ -1,0 +1,532 @@
+[
+  {
+    "category": "Security",
+    "name": "mcp-config-auditor",
+    "description": "Audits MCP server configs of AI tools for leaked keys and risky servers",
+    "tech": "Python",
+    "status": "Ready",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/mcp-config-auditor",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "prompt-injection-detector",
+    "description": "Flags prompt injection and jailbreak text before it reaches an LLM",
+    "tech": "Python",
+    "status": "Ready",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/prompt-injection-detector",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "ssh-bruteforce-detector",
+    "description": "Finds IPs brute-forcing SSH in auth logs, with live watch mode",
+    "tech": "Python",
+    "status": "Ready",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/ssh-bruteforce-detector",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "gh-actions-auditor",
+    "description": "Static audit of GitHub Actions workflows for injection and unpinned actions",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/gh-actions-auditor",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "pii-redactor",
+    "description": "Finds and redacts personal data (incl. CNIC, +92 phones) before LLM calls",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/pii-redactor",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "dep-risk-scanner",
+    "description": "Offline supply-chain checks for Python and npm dependency files",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/dep-risk-scanner",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "phishing-url-detector",
+    "description": "ML model that scores URLs for phishing and explains why",
+    "tech": "Python, scikit-learn",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/phishing-url-detector",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "email-header-analyzer",
+    "description": "Reads raw email headers and explains SPF/DKIM/DMARC and spoofing signs",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/email-header-analyzer",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "password-breach-checker",
+    "description": "Password strength estimate and k-anonymity breach check",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/password-breach-checker",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "secret-guard",
+    "description": "Pre-commit hook that blocks secrets from being committed",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/secret-guard",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "pqc-readiness-scanner",
+    "description": "Finds quantum-vulnerable crypto and builds a CycloneDX CBOM",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/pqc-readiness-scanner",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "log-anomaly-detector",
+    "description": "Learns normal web/auth log behavior and flags anomalies",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/log-anomaly-detector",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "sigma-rule-tester",
+    "description": "Runs Sigma rules against JSON logs locally, with CI test folders",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/sigma-rule-tester",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "port-scan-lite",
+    "description": "Async TCP port and service scanner for networks you own",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/port-scan-lite",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "leak-guard",
+    "description": "Fast single-binary secret scanner for folders and git history",
+    "tech": "Go",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/leak-guard",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "phishing-url-checker",
+    "description": "Browser extension that warns about lookalike and phishing domains",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/phishing-url-checker",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "fim-lite",
+    "description": "File integrity monitor with signed baselines and Wazuh/ELK output",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/fim-lite",
+    "demo": ""
+  },
+  {
+    "category": "Security",
+    "name": "sshd-config-auditor",
+    "description": "CIS-style checks for sshd_config with fix lines",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/sshd-config-auditor",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "roman-urdu-sentiment",
+    "description": "Positive/negative sentiment for Roman Urdu text",
+    "tech": "Python",
+    "status": "Ready",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/roman-urdu-sentiment",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "pk-scam-sms-detector",
+    "description": "Detects Pakistani scam SMS in English, Urdu and Roman Urdu",
+    "tech": "Python, scikit-learn",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/pk-scam-sms-detector",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "rag-eval-kit",
+    "description": "Offline retrieval evaluation: chunking, BM25, recall@k, MRR, nDCG",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/rag-eval-kit",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "agent-memory-mcp",
+    "description": "MCP server that gives coding agents local persistent memory",
+    "tech": "Python, SQLite",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/agent-memory-mcp",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "meeting-minutes-maker",
+    "description": "Turns meeting transcripts into minutes and action items",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/meeting-minutes-maker",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "roman-urdu-transliterator",
+    "description": "Converts Roman Urdu to Urdu script and back",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/roman-urdu-transliterator",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "textrank-summarizer",
+    "description": "Extractive TextRank summarizer for English and Urdu",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/textrank-summarizer",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "headline-classifier",
+    "description": "News headline topic classifier, incl. Urdu/Roman Urdu",
+    "tech": "Python, scikit-learn",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/headline-classifier",
+    "demo": ""
+  },
+  {
+    "category": "AI and ML",
+    "name": "resume-jd-matcher",
+    "description": "Ranks a folder of resumes against a job description",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/resume-jd-matcher",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "pdf-toolkit-web",
+    "description": "Merge, split, reorder, rotate and compress PDFs in the browser",
+    "tech": "JavaScript, pdf-lib",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/pdf-toolkit-web",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "resume-ats-checker",
+    "description": "Checks a resume against a job description, fully offline",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/resume-ats-checker",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "expense-splitter",
+    "description": "Splits group expenses over time with minimum settle-up payments",
+    "tech": "JavaScript, PWA",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/expense-splitter",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "image-compressor-web",
+    "description": "Batch compress, resize and convert images, strips EXIF",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/image-compressor-web",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "invoice-maker",
+    "description": "Invoices for freelancers and small shops, PKR and GST",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/invoice-maker",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "qr-toolkit-web",
+    "description": "Generate and scan QR codes offline",
+    "tech": "JavaScript, PWA",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/qr-toolkit-web",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "study-planner",
+    "description": "Spaced-repetition revision timetable around exam dates",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/study-planner",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "habit-tracker-pwa",
+    "description": "Offline habit tracker with streaks and heatmap",
+    "tech": "JavaScript, PWA",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/habit-tracker-pwa",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "POS-SYSTEM",
+    "description": "Offline point-of-sale for small shops with receipts and inventory",
+    "tech": "JavaScript, PWA",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/POS-SYSTEM",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "study-pomodoro",
+    "description": "Pomodoro timer with per-subject stats",
+    "tech": "JavaScript, PWA",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/study-pomodoro",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "bill-splitter",
+    "description": "Splits one restaurant bill item by item",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/bill-splitter",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "cgpa-planner",
+    "description": "GPA/CGPA calculator with HEC scale and target planning",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/cgpa-planner",
+    "demo": ""
+  },
+  {
+    "category": "Web apps for everyday use",
+    "name": "pk-sms-scam-detector",
+    "description": "Paste an SMS, get a scam score and advice in English and Urdu",
+    "tech": "JavaScript, Python",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/pk-sms-scam-detector",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "skill-linter",
+    "description": "Lints Agent Skills and AGENTS.md / CLAUDE.md files",
+    "tech": "TypeScript",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/skill-linter",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "context-pack",
+    "description": "Shows what eats an AI context window and builds a context pack",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/context-pack",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "diff-risk",
+    "description": "Scores a git diff or PR for review risk",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/diff-risk",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "json-yaml-toolkit",
+    "description": "Format, convert, query and diff JSON/YAML/TOML/CSV",
+    "tech": "JavaScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/json-yaml-toolkit",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "agent-run-viewer",
+    "description": "Opens AI agent session logs as a searchable timeline",
+    "tech": "TypeScript",
+    "status": "Coming soon",
+    "web": true,
+    "repo": "https://github.com/mirmueezakhtar/agent-run-viewer",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "llm-cost-tracker",
+    "description": "Local proxy that logs LLM tokens, latency and cost",
+    "tech": "Python, SQLite",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/llm-cost-tracker",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "local-llm-bench",
+    "description": "Benchmarks local LLM servers: TTFT, tokens/sec, latency",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/local-llm-bench",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "api-mock-server",
+    "description": "Serves a mock API from an OpenAPI 3 spec",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/api-mock-server",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "uptime-monitor-lite",
+    "description": "Self-hosted uptime monitor with a static status page",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/uptime-monitor-lite",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "doc2md",
+    "description": "Converts PDF, DOCX, HTML and PPTX into clean Markdown",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/doc2md",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "dupe-finder",
+    "description": "Finds duplicate files safely, with hardlink and image modes",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/dupe-finder",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "notes-to-flashcards",
+    "description": "Turns markdown notes into Anki and Quizlet cards",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/notes-to-flashcards",
+    "demo": ""
+  },
+  {
+    "category": "Developer tools",
+    "name": "timetable-solver",
+    "description": "Builds clash-free university timetables with constraints",
+    "tech": "Python",
+    "status": "Coming soon",
+    "web": false,
+    "repo": "https://github.com/mirmueezakhtar/timetable-solver",
+    "demo": ""
+  }
+]
