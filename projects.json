@@ -174,7 +174,7 @@
     "name": "sshd-config-auditor",
     "description": "CIS-style checks for sshd_config with fix lines",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/sshd-config-auditor",
     "demo": ""
@@ -384,20 +384,20 @@
     "name": "cgpa-planner",
     "description": "GPA/CGPA calculator with HEC scale and target planning",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/cgpa-planner",
-    "demo": ""
+    "demo": "https://mirmueezakhtar.github.io/cgpa-planner/"
   },
   {
     "category": "Web apps for everyday use",
     "name": "pk-sms-scam-detector",
     "description": "Paste an SMS, get a scam score and advice in English and Urdu",
     "tech": "JavaScript, Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/pk-sms-scam-detector",
-    "demo": ""
+    "demo": "https://mirmueezakhtar.github.io/pk-sms-scam-detector/"
   },
   {
     "category": "Developer tools",

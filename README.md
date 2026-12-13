@@ -27,7 +27,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [leak-guard](https://github.com/mirmueezakhtar/leak-guard) | Fast single-binary secret scanner for folders and git history | Go | Coming soon | - |
 | [phishing-url-checker](https://github.com/mirmueezakhtar/phishing-url-checker) | Browser extension that warns about lookalike and phishing domains | JavaScript | Coming soon | - |
 | [fim-lite](https://github.com/mirmueezakhtar/fim-lite) | File integrity monitor with signed baselines and Wazuh/ELK output | Python | Coming soon | - |
-| [sshd-config-auditor](https://github.com/mirmueezakhtar/sshd-config-auditor) | CIS-style checks for sshd_config with fix lines | Python | Coming soon | - |
+| [sshd-config-auditor](https://github.com/mirmueezakhtar/sshd-config-auditor) | CIS-style checks for sshd_config with fix lines | Python | Ready | - |
 
 ## AI and ML
 
@@ -58,8 +58,8 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [POS-SYSTEM](https://github.com/mirmueezakhtar/POS-SYSTEM) | Offline point-of-sale for small shops with receipts and inventory | JavaScript, PWA | Coming soon | - |
 | [study-pomodoro](https://github.com/mirmueezakhtar/study-pomodoro) | Pomodoro timer with per-subject stats | JavaScript, PWA | Coming soon | - |
 | [bill-splitter](https://github.com/mirmueezakhtar/bill-splitter) | Splits one restaurant bill item by item | JavaScript | Coming soon | - |
-| [cgpa-planner](https://github.com/mirmueezakhtar/cgpa-planner) | GPA/CGPA calculator with HEC scale and target planning | JavaScript | Coming soon | - |
-| [pk-sms-scam-detector](https://github.com/mirmueezakhtar/pk-sms-scam-detector) | Paste an SMS, get a scam score and advice in English and Urdu | JavaScript, Python | Coming soon | - |
+| [cgpa-planner](https://github.com/mirmueezakhtar/cgpa-planner) | GPA/CGPA calculator with HEC scale and target planning | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/cgpa-planner/) |
+| [pk-sms-scam-detector](https://github.com/mirmueezakhtar/pk-sms-scam-detector) | Paste an SMS, get a scam score and advice in English and Urdu | JavaScript, Python | Ready | [open](https://mirmueezakhtar.github.io/pk-sms-scam-detector/) |
 
 ## Developer tools
 
