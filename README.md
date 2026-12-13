@@ -41,7 +41,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [roman-urdu-transliterator](https://github.com/mirmueezakhtar/roman-urdu-transliterator) | Converts Roman Urdu to Urdu script and back | Python | Coming soon | - |
 | [textrank-summarizer](https://github.com/mirmueezakhtar/textrank-summarizer) | Extractive TextRank summarizer for English and Urdu | Python | Coming soon | - |
 | [headline-classifier](https://github.com/mirmueezakhtar/headline-classifier) | News headline topic classifier, incl. Urdu/Roman Urdu | Python, scikit-learn | Coming soon | - |
-| [resume-jd-matcher](https://github.com/mirmueezakhtar/resume-jd-matcher) | Ranks a folder of resumes against a job description | Python | Coming soon | - |
+| [resume-jd-matcher](https://github.com/mirmueezakhtar/resume-jd-matcher) | Ranks a folder of resumes against a job description | Python | Ready | - |
 
 ## Web apps for everyday use
 

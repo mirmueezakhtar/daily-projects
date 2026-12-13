@@ -264,7 +264,7 @@
     "name": "resume-jd-matcher",
     "description": "Ranks a folder of resumes against a job description",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/resume-jd-matcher",
     "demo": ""
