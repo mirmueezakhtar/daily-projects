@@ -254,7 +254,7 @@
     "name": "headline-classifier",
     "description": "News headline topic classifier, incl. Urdu/Roman Urdu",
     "tech": "Python, scikit-learn",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/headline-classifier",
     "demo": ""
