@@ -16,8 +16,8 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [pii-redactor](https://github.com/mirmueezakhtar/pii-redactor) | Finds and redacts personal data (incl. CNIC, +92 phones) before LLM calls | Python | Ready | - |
 | [dep-risk-scanner](https://github.com/mirmueezakhtar/dep-risk-scanner) | Offline supply-chain checks for Python and npm dependency files | Python | Ready | - |
 | [phishing-url-detector](https://github.com/mirmueezakhtar/phishing-url-detector) | ML model that scores URLs for phishing and explains why | Python, scikit-learn | Ready | - |
-| [email-header-analyzer](https://github.com/mirmueezakhtar/email-header-analyzer) | Reads raw email headers and explains SPF/DKIM/DMARC and spoofing signs | JavaScript | Ready | - |
-| [password-breach-checker](https://github.com/mirmueezakhtar/password-breach-checker) | Password strength estimate and k-anonymity breach check | JavaScript | Ready | - |
+| [email-header-analyzer](https://github.com/mirmueezakhtar/email-header-analyzer) | Reads raw email headers and explains SPF/DKIM/DMARC and spoofing signs | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/email-header-analyzer/) |
+| [password-breach-checker](https://github.com/mirmueezakhtar/password-breach-checker) | Password strength estimate and k-anonymity breach check | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/password-breach-checker/) |
 | [secret-guard](https://github.com/mirmueezakhtar/secret-guard) | Pre-commit hook that blocks secrets from being committed | Python | In progress | - |
 | [pqc-readiness-scanner](https://github.com/mirmueezakhtar/pqc-readiness-scanner) | Finds quantum-vulnerable crypto and builds a CycloneDX CBOM | Python | In progress | - |
 | [log-anomaly-detector](https://github.com/mirmueezakhtar/log-anomaly-detector) | Learns normal web/auth log behavior and flags anomalies | Python | Ready | - |
@@ -46,15 +46,15 @@ I build them a stage at a time, so some are still in progress or not started yet
 
 | Project | What it does | Tech | Status | Live demo |
 |---|---|---|---|---|
-| [pdf-toolkit-web](https://github.com/mirmueezakhtar/pdf-toolkit-web) | Merge, split, reorder, rotate and compress PDFs in the browser | JavaScript, pdf-lib | Coming soon | - |
-| [resume-ats-checker](https://github.com/mirmueezakhtar/resume-ats-checker) | Checks a resume against a job description, fully offline | JavaScript | Ready | - |
-| [expense-splitter](https://github.com/mirmueezakhtar/expense-splitter) | Splits group expenses over time with minimum settle-up payments | JavaScript, PWA | Ready | - |
-| [image-compressor-web](https://github.com/mirmueezakhtar/image-compressor-web) | Batch compress, resize and convert images, strips EXIF | JavaScript | Ready | - |
+| [pdf-toolkit-web](https://github.com/mirmueezakhtar/pdf-toolkit-web) | Merge, split, reorder, rotate and compress PDFs in the browser | JavaScript, pdf-lib | Ready | [open](https://mirmueezakhtar.github.io/pdf-toolkit-web/) |
+| [resume-ats-checker](https://github.com/mirmueezakhtar/resume-ats-checker) | Checks a resume against a job description, fully offline | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/resume-ats-checker/) |
+| [expense-splitter](https://github.com/mirmueezakhtar/expense-splitter) | Splits group expenses over time with minimum settle-up payments | JavaScript, PWA | Ready | [open](https://mirmueezakhtar.github.io/expense-splitter/) |
+| [image-compressor-web](https://github.com/mirmueezakhtar/image-compressor-web) | Batch compress, resize and convert images, strips EXIF | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/image-compressor-web/) |
 | [invoice-maker](https://github.com/mirmueezakhtar/invoice-maker) | Invoices for freelancers and small shops, PKR and GST | JavaScript | In progress | - |
 | [qr-toolkit-web](https://github.com/mirmueezakhtar/qr-toolkit-web) | Generate and scan QR codes offline | JavaScript, PWA | In progress | - |
 | [study-planner](https://github.com/mirmueezakhtar/study-planner) | Spaced-repetition revision timetable around exam dates | JavaScript | In progress | - |
 | [habit-tracker-pwa](https://github.com/mirmueezakhtar/habit-tracker-pwa) | Offline habit tracker with streaks and heatmap | JavaScript, PWA | In progress | - |
-| [POS-SYSTEM](https://github.com/mirmueezakhtar/POS-SYSTEM) | Offline point-of-sale for small shops with receipts and inventory | JavaScript, PWA | Coming soon | - |
+| [POS-SYSTEM](https://github.com/mirmueezakhtar/POS-SYSTEM) | Offline point-of-sale for small shops with receipts and inventory | JavaScript, PWA | Ready | [open](https://mirmueezakhtar.github.io/POS-SYSTEM/) |
 | [study-pomodoro](https://github.com/mirmueezakhtar/study-pomodoro) | Pomodoro timer with per-subject stats | JavaScript, PWA | Ready | [open](https://mirmueezakhtar.github.io/study-pomodoro/) |
 | [bill-splitter](https://github.com/mirmueezakhtar/bill-splitter) | Splits one restaurant bill item by item | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/bill-splitter/) |
 | [cgpa-planner](https://github.com/mirmueezakhtar/cgpa-planner) | GPA/CGPA calculator with HEC scale and target planning | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/cgpa-planner/) |
@@ -67,8 +67,8 @@ I build them a stage at a time, so some are still in progress or not started yet
 | [skill-linter](https://github.com/mirmueezakhtar/skill-linter) | Lints Agent Skills and AGENTS.md / CLAUDE.md files | TypeScript | Ready | - |
 | [context-pack](https://github.com/mirmueezakhtar/context-pack) | Shows what eats an AI context window and builds a context pack | Python | Ready | - |
 | [diff-risk](https://github.com/mirmueezakhtar/diff-risk) | Scores a git diff or PR for review risk | Python | Ready | - |
-| [json-yaml-toolkit](https://github.com/mirmueezakhtar/json-yaml-toolkit) | Format, convert, query and diff JSON/YAML/TOML/CSV | JavaScript | Ready | - |
-| [agent-run-viewer](https://github.com/mirmueezakhtar/agent-run-viewer) | Opens AI agent session logs as a searchable timeline | TypeScript | Coming soon | - |
+| [json-yaml-toolkit](https://github.com/mirmueezakhtar/json-yaml-toolkit) | Format, convert, query and diff JSON/YAML/TOML/CSV | JavaScript | Ready | [open](https://mirmueezakhtar.github.io/json-yaml-toolkit/) |
+| [agent-run-viewer](https://github.com/mirmueezakhtar/agent-run-viewer) | Opens AI agent session logs as a searchable timeline | TypeScript | Ready | [open](https://mirmueezakhtar.github.io/agent-run-viewer/) |
 | [llm-cost-tracker](https://github.com/mirmueezakhtar/llm-cost-tracker) | Local proxy that logs LLM tokens, latency and cost | Python, SQLite | In progress | - |
 | [local-llm-bench](https://github.com/mirmueezakhtar/local-llm-bench) | Benchmarks local LLM servers: TTFT, tokens/sec, latency | Python | Ready | - |
 | [api-mock-server](https://github.com/mirmueezakhtar/api-mock-server) | Serves a mock API from an OpenAPI 3 spec | Python | In progress | - |
@@ -80,7 +80,7 @@ I build them a stage at a time, so some are still in progress or not started yet
 
 ## Status
 
-38 of 53 ready. "Ready" means the project has a 1.0.0 release in its CHANGELOG, tests and CI.
+41 of 53 ready. "Ready" means the project has a 1.0.0 release in its CHANGELOG, tests and CI.
 
 ## License
 
