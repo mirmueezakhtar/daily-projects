@@ -34,7 +34,7 @@
     "name": "gh-actions-auditor",
     "description": "Static audit of GitHub Actions workflows for injection and unpinned actions",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/gh-actions-auditor",
     "demo": ""
@@ -44,7 +44,7 @@
     "name": "pii-redactor",
     "description": "Finds and redacts personal data (incl. CNIC, +92 phones) before LLM calls",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/pii-redactor",
     "demo": ""
@@ -54,7 +54,7 @@
     "name": "dep-risk-scanner",
     "description": "Offline supply-chain checks for Python and npm dependency files",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/dep-risk-scanner",
     "demo": ""
@@ -64,7 +64,7 @@
     "name": "phishing-url-detector",
     "description": "ML model that scores URLs for phishing and explains why",
     "tech": "Python, scikit-learn",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/phishing-url-detector",
     "demo": ""
@@ -74,7 +74,7 @@
     "name": "email-header-analyzer",
     "description": "Reads raw email headers and explains SPF/DKIM/DMARC and spoofing signs",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/email-header-analyzer",
     "demo": ""
@@ -84,7 +84,7 @@
     "name": "password-breach-checker",
     "description": "Password strength estimate and k-anonymity breach check",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/password-breach-checker",
     "demo": ""
@@ -94,7 +94,7 @@
     "name": "secret-guard",
     "description": "Pre-commit hook that blocks secrets from being committed",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/secret-guard",
     "demo": ""
@@ -104,7 +104,7 @@
     "name": "pqc-readiness-scanner",
     "description": "Finds quantum-vulnerable crypto and builds a CycloneDX CBOM",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/pqc-readiness-scanner",
     "demo": ""
@@ -114,7 +114,7 @@
     "name": "log-anomaly-detector",
     "description": "Learns normal web/auth log behavior and flags anomalies",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/log-anomaly-detector",
     "demo": ""
@@ -124,7 +124,7 @@
     "name": "sigma-rule-tester",
     "description": "Runs Sigma rules against JSON logs locally, with CI test folders",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/sigma-rule-tester",
     "demo": ""
@@ -134,7 +134,7 @@
     "name": "port-scan-lite",
     "description": "Async TCP port and service scanner for networks you own",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/port-scan-lite",
     "demo": ""
@@ -144,7 +144,7 @@
     "name": "leak-guard",
     "description": "Fast single-binary secret scanner for folders and git history",
     "tech": "Go",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/leak-guard",
     "demo": ""
@@ -194,7 +194,7 @@
     "name": "pk-scam-sms-detector",
     "description": "Detects Pakistani scam SMS in English, Urdu and Roman Urdu",
     "tech": "Python, scikit-learn",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/pk-scam-sms-detector",
     "demo": ""
@@ -204,7 +204,7 @@
     "name": "rag-eval-kit",
     "description": "Offline retrieval evaluation: chunking, BM25, recall@k, MRR, nDCG",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/rag-eval-kit",
     "demo": ""
@@ -214,7 +214,7 @@
     "name": "agent-memory-mcp",
     "description": "MCP server that gives coding agents local persistent memory",
     "tech": "Python, SQLite",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/agent-memory-mcp",
     "demo": ""
@@ -224,7 +224,7 @@
     "name": "meeting-minutes-maker",
     "description": "Turns meeting transcripts into minutes and action items",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/meeting-minutes-maker",
     "demo": ""
@@ -234,7 +234,7 @@
     "name": "roman-urdu-transliterator",
     "description": "Converts Roman Urdu to Urdu script and back",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/roman-urdu-transliterator",
     "demo": ""
@@ -244,7 +244,7 @@
     "name": "textrank-summarizer",
     "description": "Extractive TextRank summarizer for English and Urdu",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/textrank-summarizer",
     "demo": ""
@@ -284,7 +284,7 @@
     "name": "resume-ats-checker",
     "description": "Checks a resume against a job description, fully offline",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/resume-ats-checker",
     "demo": ""
@@ -294,7 +294,7 @@
     "name": "expense-splitter",
     "description": "Splits group expenses over time with minimum settle-up payments",
     "tech": "JavaScript, PWA",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/expense-splitter",
     "demo": ""
@@ -304,7 +304,7 @@
     "name": "image-compressor-web",
     "description": "Batch compress, resize and convert images, strips EXIF",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/image-compressor-web",
     "demo": ""
@@ -314,7 +314,7 @@
     "name": "invoice-maker",
     "description": "Invoices for freelancers and small shops, PKR and GST",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/invoice-maker",
     "demo": ""
@@ -324,7 +324,7 @@
     "name": "qr-toolkit-web",
     "description": "Generate and scan QR codes offline",
     "tech": "JavaScript, PWA",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/qr-toolkit-web",
     "demo": ""
@@ -334,7 +334,7 @@
     "name": "study-planner",
     "description": "Spaced-repetition revision timetable around exam dates",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/study-planner",
     "demo": ""
@@ -344,7 +344,7 @@
     "name": "habit-tracker-pwa",
     "description": "Offline habit tracker with streaks and heatmap",
     "tech": "JavaScript, PWA",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/habit-tracker-pwa",
     "demo": ""
@@ -404,7 +404,7 @@
     "name": "skill-linter",
     "description": "Lints Agent Skills and AGENTS.md / CLAUDE.md files",
     "tech": "TypeScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/skill-linter",
     "demo": ""
@@ -414,7 +414,7 @@
     "name": "context-pack",
     "description": "Shows what eats an AI context window and builds a context pack",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/context-pack",
     "demo": ""
@@ -424,7 +424,7 @@
     "name": "diff-risk",
     "description": "Scores a git diff or PR for review risk",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/diff-risk",
     "demo": ""
@@ -434,7 +434,7 @@
     "name": "json-yaml-toolkit",
     "description": "Format, convert, query and diff JSON/YAML/TOML/CSV",
     "tech": "JavaScript",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": true,
     "repo": "https://github.com/mirmueezakhtar/json-yaml-toolkit",
     "demo": ""
@@ -454,7 +454,7 @@
     "name": "llm-cost-tracker",
     "description": "Local proxy that logs LLM tokens, latency and cost",
     "tech": "Python, SQLite",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/llm-cost-tracker",
     "demo": ""
@@ -464,7 +464,7 @@
     "name": "local-llm-bench",
     "description": "Benchmarks local LLM servers: TTFT, tokens/sec, latency",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/local-llm-bench",
     "demo": ""
@@ -474,7 +474,7 @@
     "name": "api-mock-server",
     "description": "Serves a mock API from an OpenAPI 3 spec",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/api-mock-server",
     "demo": ""
@@ -484,7 +484,7 @@
     "name": "uptime-monitor-lite",
     "description": "Self-hosted uptime monitor with a static status page",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "In progress",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/uptime-monitor-lite",
     "demo": ""
@@ -494,7 +494,7 @@
     "name": "doc2md",
     "description": "Converts PDF, DOCX, HTML and PPTX into clean Markdown",
     "tech": "Python",
-    "status": "Coming soon",
+    "status": "Ready",
     "web": false,
     "repo": "https://github.com/mirmueezakhtar/doc2md",
     "demo": ""
